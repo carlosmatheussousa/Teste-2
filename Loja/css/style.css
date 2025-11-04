@@ -1,0 +1,25 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    border-style: dashed;
+    border-color: #11005a;
+    text-align: center;
+}
+
+
+
+footer {
+
+    background-color: #555555;
+
+    color: #ffffff;
+
+    padding: 20px;
+}
+
+.produto-item {
+    color: #c90606;
+    font-weight: bold;
+}
